@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora | Modern E-Commerce</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">✨ Nexora</a>
+
+            <div class="nav-wrapper">
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-item active">Home</a>
+                    <a href="products.html" class="nav-item">Products</a>
+                    <a href="#about" class="nav-item">About</a>
+                    <a href="#contact" class="nav-item">Contact</a>
+                </nav>
+            </div>
+
+            <div class="nav-actions">
+                <span class="user-info" id="user-name"></span>
+                <a href="login.html" id="login-link" class="btn btn-outline">Login</a>
+                <button id="logout-btn" class="btn btn-outline" style="display: none;">Logout</button>
+
+                <div class="cart-icon-wrapper">
+                    <a href="cart.html" class="btn btn-primary">
+                        🛒 Cart
+                        <span class="cart-badge" id="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- CAROUSEL/SLIDER SECTION -->
+        <section id="hero-slider" class="carousel">
+            <!-- Dynamically populated by slider.js -->
+        </section>
+
+        <!-- SECTION: Featured Products -->
+        <section class="mt-2xl">
+            <h2 style="margin-bottom: var(--spacing-xl);">🌟 Featured Collection</h2>
+
+            <!-- FILTERS -->
+            <div id="product-filters" class="filters-section">
+                <!-- Dynamically populated categories -->
+            </div>
+
+            <!-- PRODUCT GRID -->
+            <div id="product-list" class="product-grid">
+                <!-- Dynamically populated products -->
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.875rem;">
+                        Your trusted online marketplace for quality products at great prices.
+                    </p>
+                    <div class="social-icons" style="margin-top: var(--spacing-lg);">
+                        <a href="#" class="social-icon">f</a>
+                        <a href="#" class="social-icon">𝕏</a>
+                        <a href="#" class="social-icon">IG</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p style="color: rgba(255, 255, 255, 0.7); font-size: 0.875rem; margin-bottom: var(--spacing-md);">
+                        Subscribe to get special offers and updates
+                    </p>
+                    <form class="newsletter-form" style="gap: var(--spacing-sm);">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexora. All rights reserved.</p>
+                <div style="display: flex; gap: var(--spacing-xl); font-size: 0.875rem;">
+                    <a href="#" style="color: rgba(255, 255, 255, 0.7);">Privacy Policy</a>
+                    <a href="#" style="color: rgba(255, 255, 255, 0.7);">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" class="back-to-top" title="Back to Top">↑</button>
+
+    <!-- SCRIPTS -->
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed | Nexora</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card text-center">
+            <!-- Success Icon -->
+            <div style="font-size: 4rem; margin-bottom: var(--spacing-lg);">✅</div>
+
+            <!-- Success Heading -->
+            <h1 style="color: var(--success); margin-bottom: var(--spacing-md);">Order Confirmed!</h1>
+
+            <!-- Success Message -->
+            <p style="color: var(--text-secondary); margin-bottom: var(--spacing-xl); line-height: 1.6;">
+                Thank you for your purchase! Your order has been placed successfully.
+                <br><br>
+                <strong>Order Status:</strong> Processing<br>
+                Your products are being prepared for shipment and will arrive soon.
+            </p>
+
+            <!-- Tracking Number (Optional) -->
+            <div
+                style="background: var(--primary-lighter); padding: var(--spacing-lg); border-radius: var(--radius-lg); margin-bottom: var(--spacing-xl);">
+                <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">
+                    Tracking Number:
+                </p>
+                <p style="color: var(--primary); font-weight: 700; font-size: 1.1rem;">
+                    ORD-2026-12345
+                </p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-lg);">
+                <a href="index.html" class="btn btn-primary" style="flex: 1;">Continue Shopping</a>
+                <a href="products.html" class="btn btn-outline" style="flex: 1;">View Products</a>
+            </div>
+
+            <!-- Divider -->
+            <div
+                style="border-top: 1px solid var(--border); padding-top: var(--spacing-lg); margin-top: var(--spacing-lg);">
+                <p style="font-size: 0.875rem; color: var(--text-secondary);">
+                    📧 A confirmation email has been sent to your registered email address.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script>
+        // Direct access protection
+        if (!isLoggedIn()) {
+            window.location.href = 'login.html';
+        } else {
+            // Clear cart after successful "purchase"
+            clearCart();
+        }
+    </script>
+</body>
+
+</html>
